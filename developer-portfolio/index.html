@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Creative Developer Portfolio</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="A premium developer portfolio showcasing high-performance web applications, modern designs, and creative coding. Built with HTML, CSS, and JS.">
+    <!-- Google Fonts: Outfit & Fira Code -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-dot"></span>
+                Aura<span class="logo-accent">.</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#contact" class="btn btn-outline btn-sm">Let's Connect</a>
+            </div>
+
+            <!-- Hamburger Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-glow-1"></div>
+            <div class="hero-glow-2"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Available for Full-time Roles</span>
+                    <h1 class="hero-title">
+                        Building Digital <br>
+                        <span class="text-gradient">Experiences That Matter</span>
+                    </h1>
+                    <p class="hero-description">
+                        Hi, I'm <span class="highlight-text">Sourabh Panwar</span>. I design and code beautifully simple, responsive, and high-performance web applications. Welcome to my creative developer space.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="terminal-card">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">bash - portfolio.js</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p class="code-line"><span class="code-keyword">const</span> developer = {</p>
+                            <p class="code-line pad-1"><span class="code-property">name</span>: <span class="code-string">"Sourabh Panwar"</span>,</p>
+                            <p class="code-line pad-1"><span class="code-property">role</span>: <span class="code-string">"Full Stack Web Developer"</span>,</p>
+                            <p class="code-line pad-1"><span class="code-property">skills</span>: [<span class="code-string">"HTML5"</span>, <span class="code-string">"CSS3"</span>, <span class="code-string">"JS"</span>, <span class="code-string">"React"</span>, <span class="code-string">"Node"</span>],</p>
+                            <p class="code-line pad-1"><span class="code-property">passion</span>: <span class="code-string">"Pixel-perfect, interactive UI design"</span></p>
+                            <p class="code-line">};</p>
+                            <br>
+                            <p class="code-line"><span class="code-keyword">console</span>.<span class="code-method">log</span>(developer.<span class="code-property">passion</span>);</p>
+                            <p class="code-output">// "Pixel-perfect, interactive UI design"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-graphic">
+                        <div class="about-box">
+                            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="blob-svg">
+                                <defs>
+                                    <linearGradient id="blob-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#a855f7" />
+                                        <stop offset="100%" stop-color="#06b6d4" />
+                                    </linearGradient>
+                                </defs>
+                                <path fill="url(#blob-grad)" d="M40.1,-69C51.6,-61.7,60.5,-50.2,68,-37.6C75.6,-25,81.8,-11.2,80.7,2.2C79.7,15.6,71.4,28.7,62.8,39.6C54.2,50.6,45.4,59.5,34.5,65.8C23.6,72.2,10.6,76.1,-2.4,79.5C-15.5,82.9,-30.9,85.8,-43.3,80.6C-55.8,75.4,-65.2,62,-72.1,48.5C-79,35.1,-83.4,21.5,-82.9,8.4C-82.4,-4.8,-77.1,-17.5,-70.6,-28.9C-64.2,-40.3,-56.7,-50.5,-46.6,-58.5C-36.6,-66.4,-23.9,-72.1,-10.8,-73.4C2.3,-74.6,15.2,-71.4,28.6,-70.3C32.8,-70,36.5,-69.6,40.1,-69Z" transform="translate(100 100)" />
+                            </svg>
+                            <div class="experience-card">
+                                <span class="exp-number">100%</span>
+                                <span class="exp-label">Committed to Quality</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-info">
+                        <p class="about-text">
+                            I am a passionate web developer with a keen eye for styling, layouts, and responsive designs. I love transforming complex problems into elegant, user-friendly interfaces.
+                        </p>
+                        <p class="about-text">
+                            My journey began with writing simple HTML pages and styling them with CSS. Now, I specialize in crafting interactive applications, building reusable layouts, and ensuring accessibility and speed across all devices.
+                        </p>
+                        
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Projects Built</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">150+</span>
+                                <span class="stat-label">Github Commits</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Continuous Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Stack</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon html">
+                            <!-- SVG HTML Icon -->
+                            <svg viewBox="0 0 24 24" class="svg-icon"><path d="M12 2L2 22l10-4 10 4L12 2z" fill="#f06529"/></svg>
+                        </div>
+                        <h3 class="skill-title">HTML5</h3>
+                        <p class="skill-desc">Structuring clean, semantic layouts, SEO-optimized elements, and modern accessibility practices.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon css">
+                            <!-- SVG CSS Icon -->
+                            <svg viewBox="0 0 24 24" class="svg-icon"><path d="M12 2L2 22l10-4 10 4L12 2z" fill="#2965f1"/></svg>
+                        </div>
+                        <h3 class="skill-title">CSS3</h3>
+                        <p class="skill-desc">Styling with Grid/Flexbox layouts, responsive design, transitions, variables, and premium UI animations.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon js">
+                            <!-- SVG JS Icon -->
+                            <svg viewBox="0 0 24 24" class="svg-icon"><path d="M3 3h18v18H3V3zm12.5 12.5c0-.8-.7-1.5-1.5-1.5h-2v-1h2c.8 0 1.5-.7 1.5-1.5V10c0-.8-.7-1.5-1.5-1.5H10v2h3v1h-2c-.8 0-1.5.7-1.5 1.5v3.5h5v-2z" fill="#f7df1e"/></svg>
+                        </div>
+                        <h3 class="skill-title">JavaScript</h3>
+                        <p class="skill-desc">Creating rich interactive elements, DOM manipulation, asynchronous actions, and state handling.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon react">
+                            <!-- SVG React-like Icon -->
+                            <svg viewBox="0 0 24 24" class="svg-icon"><path d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zm1 10h5v-2h-5V5h-2v5H6v2h5v5h2v-5z" fill="#00d8ff"/></svg>
+                        </div>
+                        <h3 class="skill-title">Modern Web Tools</h3>
+                        <p class="skill-desc">Integrating Git/GitHub version control, responsive testing, and modern frontend tools like Vite.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I've Done</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <!-- Custom project SVG design layout inside image placeholder -->
+                            <svg viewBox="0 0 400 250" class="project-svg">
+                                <rect width="100%" height="100%" fill="#1e293b"/>
+                                <circle cx="50" cy="50" r="10" fill="#a855f7" opacity="0.8"/>
+                                <rect x="80" y="45" width="240" height="10" rx="3" fill="#cbd5e1" opacity="0.3"/>
+                                <rect x="50" y="80" width="300" height="80" rx="6" fill="#334155"/>
+                                <rect x="70" y="100" width="100" height="8" rx="2" fill="#38bdf8"/>
+                                <rect x="70" y="120" width="160" height="8" rx="2" fill="#cbd5e1" opacity="0.5"/>
+                                <rect x="70" y="140" width="60" height="8" rx="2" fill="#a855f7"/>
+                            </svg>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS Grid</span>
+                                <span class="tag">Vanilla JS</span>
+                            </div>
+                            <h3 class="project-title">Zenith Dashboard</h3>
+                            <p class="project-description">A gorgeous dark-themed admin dashboard with responsive grids, interactive line graphs, and sidebar navigation toggles.</p>
+                            <div class="project-links">
+                                <a href="#" class="btn-link">Live Demo &rarr;</a>
+                                <a href="#" class="btn-link secondary">Code &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <svg viewBox="0 0 400 250" class="project-svg">
+                                <rect width="100%" height="100%" fill="#0f172a"/>
+                                <circle cx="350" cy="60" r="40" fill="#06b6d4" opacity="0.2"/>
+                                <rect x="50" y="50" width="200" height="20" rx="4" fill="#a855f7" opacity="0.6"/>
+                                <rect x="50" y="90" width="280" height="12" rx="4" fill="#cbd5e1" opacity="0.3"/>
+                                <rect x="50" y="115" width="220" height="12" rx="4" fill="#cbd5e1" opacity="0.3"/>
+                                <rect x="50" y="150" width="120" height="35" rx="6" fill="#06b6d4"/>
+                            </svg>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Tailwind</span>
+                                <span class="tag">API</span>
+                                <span class="tag">React</span>
+                            </div>
+                            <h3 class="project-title">Nova SaaS Landing</h3>
+                            <p class="project-description">A sleek marketing landing page with gorgeous micro-interactions, responsive flexbox sections, and custom-styled subscription cards.</p>
+                            <div class="project-links">
+                                <a href="#" class="btn-link">Live Demo &rarr;</a>
+                                <a href="#" class="btn-link secondary">Code &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <svg viewBox="0 0 400 250" class="project-svg">
+                                <rect width="100%" height="100%" fill="#111827"/>
+                                <g transform="translate(60, 40)">
+                                    <rect x="0" y="0" width="280" height="160" rx="8" fill="#1f2937" stroke="#374151" stroke-width="2"/>
+                                    <line x1="20" y1="30" x2="260" y2="30" stroke="#4b5563" stroke-width="2"/>
+                                    <circle cx="240" cy="15" r="4" fill="#ef4444"/>
+                                    <circle cx="250" cy="15" r="4" fill="#eab308"/>
+                                    <circle cx="260" cy="15" r="4" fill="#22c55e"/>
+                                    <rect x="30" y="60" width="60" height="60" rx="6" fill="#4f46e5" opacity="0.8"/>
+                                    <rect x="110" y="65" width="140" height="10" rx="2" fill="#cbd5e1" opacity="0.8"/>
+                                    <rect x="110" y="85" width="100" height="10" rx="2" fill="#cbd5e1" opacity="0.5"/>
+                                    <rect x="110" y="105" width="120" height="10" rx="2" fill="#cbd5e1" opacity="0.5"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS variables</span>
+                                <span class="tag">JS</span>
+                            </div>
+                            <h3 class="project-title">Apex Task Planner</h3>
+                            <p class="project-description">A lightweight productivity utility web app featuring drag-and-drop task boards, state persistence via localStorage, and a neat dark mode switch.</p>
+                            <div class="project-links">
+                                <a href="#" class="btn-link">Live Demo &rarr;</a>
+                                <a href="#" class="btn-link secondary">Code &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Start A Conversation</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's build something beautiful together.</h3>
+                        <p>Feel free to reach out if you are looking for a developer, want to collaborate on a project, or just want to say hi!</p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <span class="detail-icon">
+                                    <svg viewBox="0 0 24 24" class="svg-icon-sm"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                                </span>
+                                <span class="detail-text">sourabhpanwar.dev@gmail.com</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-icon">
+                                    <svg viewBox="0 0 24 24" class="svg-icon-sm"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+                                </span>
+                                <span class="detail-text">New Delhi, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send Message</button>
+                            <div id="form-feedback" class="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#" class="logo">Aura<span class="logo-accent">.</span></a>
+                <p class="footer-desc">Crafting digital products with elegance, precision, and passion.</p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub" class="social-link">
+                        <svg viewBox="0 0 24 24" class="svg-social"><path d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="social-link">
+                        <svg viewBox="0 0 24 24" class="svg-social"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" fill="currentColor"/></svg>
+                    </a>
+                </div>
+                <p class="copyright-text">&copy; 2026 Sourabh Panwar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <svg viewBox="0 0 24 24" class="svg-icon-sm"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z" fill="currentColor"/></svg>
+    </a>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
